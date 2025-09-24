@@ -11,14 +11,14 @@ namespace FrmBasicThread
     {
         public static void thread1()
         {
-            int thrd = 0;
+            int thrd = 1;
             do
             {
                 Thread thread = Thread.CurrentThread;
                 Console.WriteLine("Name of Thread: " + thread.Name + " = " + thrd);
                 thrd++;
                 Thread.Sleep(1500);
-            } while (thrd != 5);
+            } while (thrd != 6);
 
 
         }
