@@ -35,5 +35,10 @@ namespace FrmBasicThread
 
             label1.Text = "-End of Thread-";
         }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
