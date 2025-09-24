@@ -21,7 +21,8 @@ namespace FrmBasicThread
        
         private void button1_Click(object sender, EventArgs e)
         {
-            
+            Thread threadA = new Thread(MyThreadClass1.thread1);
+            Thread threadB = new Thread(MyThreadClass1.thread1);
         }
     }
 }
