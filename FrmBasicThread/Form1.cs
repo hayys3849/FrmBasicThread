@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Reflection.Emit;
 using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading;
@@ -22,9 +23,17 @@ namespace FrmBasicThread
         private void button1_Click(object sender, EventArgs e)
         {
             Thread threadA = new Thread(MyThreadClass1.thread1);
-            threadA.Name = "threadA";
+            threadA.Name = "ThreadA";
             Thread threadB = new Thread(MyThreadClass1.thread1);
-            threadA.Name = "threadB";
+            threadB.Name = "ThreadB";
+
+            threadA.Start();
+            threadB.Start();
+
+            threadA.Join();
+            threadB.Join();
+
+            label1.Text = "-End of Thread-";
         }
     }
 }
